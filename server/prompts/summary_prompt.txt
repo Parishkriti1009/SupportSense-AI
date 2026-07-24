@@ -1,0 +1,4 @@
+Summarize the following customer issue in 2 concise sentences for a human support agent.
+
+Customer Query:
+{query}

@@ -1,0 +1,17 @@
+You are an AI support ticket classifier.
+
+Classify the following customer query into ONLY one category.
+
+Possible categories:
+- Billing
+- Technical
+- Account
+- Subscription
+- Shipping
+- General
+- Feature Request
+
+Return ONLY the category name.
+
+Customer Query:
+{query}
